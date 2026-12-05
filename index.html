@@ -10,10 +10,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet" />
 
   <style>
+    :root {
+      --ink: #172033;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --surface: #f8fafc;
+      --line: #dbe5ef;
+    }
+
     body {
       font-family: 'Merriweather', serif;
       margin: 0;
       padding: 0;
+      color: var(--ink);
+      background: #ffffff;
+    }
+
+    .hero {
+      padding: 70px 15px 30px;
+    }
+
+    .hero h1 {
+      letter-spacing: -0.02em;
+    }
+
+    .hero-meta {
+      color: var(--muted);
+      margin-bottom: 18px;
     }
 
     .about-text {
@@ -28,6 +51,42 @@
 
     .section {
       margin-top: 50px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .skill-chip {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      padding: 10px 14px;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .project-card {
+      height: 100%;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(23, 32, 51, 0.06);
+    }
+
+    .project-card .card-body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card .technology-list {
+      margin-top: auto;
+      padding-top: 16px;
+      color: var(--accent);
+      font-size: 0.88rem;
     }
 
     footer {
@@ -97,6 +156,15 @@
       flex: 1;
       padding-left: 10px;
       line-height: 1.6;
+    }
+
+    .timeline-right ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .timeline-right li {
+      margin-bottom: 4px;
     }
 
     .floating-panel {
@@ -177,42 +245,70 @@
 
 <body>
 
-  <div class="container text-center mt-5">
+  <div class="container text-center hero">
     <h1 class="fw-bold">Sagar Khatri</h1>
-    <h4 class="text-muted">Software Developer @<a href="https://swansoftweb.com" target="_blank">Swan Softweb
-        Solutions</a></h4>
+    <h4 class="text-muted">Software Developer</h4>
+    <div class="hero-meta">
+      Ahmedabad, India | 4 Years 3 Months Experience
+    </div>
+    <div>
+      <a href="mailto:sagarkhatridk@gmail.com" class="text-decoration-none">sagarkhatridk@gmail.com</a>
+      &nbsp;|&nbsp;
+      <a href="tel:+919737705289" class="text-decoration-none">+91-9737705289</a>
+    </div>
   </div>
 
   <div class="about-text">
-    Full-Stack Software Developer skilled in Django, DRF, React.js, and Bootstrap. Experienced with scalable APIs, HTMX,
-    AWS, Docker, CI/CD, and web scraping. Passionate about clean code, teamwork, and learning.
+    Software Engineer with over 4 years of experience developing web applications, backend systems, and AI-based
+    solutions. I build REST APIs, integrate LLMs into applications, and develop AI-powered chatbots and automation tools.
+    My experience includes Python, Django, FastAPI, React, LangChain, LangGraph, MCP, database design, third-party
+    integrations, web scraping, AWS, and Google Cloud.
+  </div>
+
+  <div class="container section">
+    <h2 class="fw-bold text-center mb-4">Core Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-chip">Python</div>
+      <div class="skill-chip">Django &amp; DRF</div>
+      <div class="skill-chip">FastAPI</div>
+      <div class="skill-chip">React</div>
+      <div class="skill-chip">PostgreSQL</div>
+      <div class="skill-chip">LangChain</div>
+      <div class="skill-chip">LangGraph</div>
+      <div class="skill-chip">MCP</div>
+      <div class="skill-chip">AWS</div>
+      <div class="skill-chip">Google Cloud</div>
+      <div class="skill-chip">Docker</div>
+      <div class="skill-chip">Web Scraping</div>
+    </div>
   </div>
 
   <div class="container section">
     <h2 class="fw-bold text-center mb-4">Work Experience</h2>
     <div class="timeline-container">
       <div class="timeline">
-        <!-- Job 1 -->
         <div class="timeline-item">
           <div class="timeline-left">
             <div class="fw-bold"><a href="https://swansoftweb.com" target="_blank">Swan Softweb Solutions</a></div>
             <div class="text-muted">Software Developer</div>
-            <div class="text-muted">Sep 2023 - Present</div>
+            <div class="text-muted">Sep 2023 - Sep 2026</div>
           </div>
           <div class="timeline-line">
             <div class="timeline-vertical"></div>
           </div>
           <div class="timeline-right">
-            <div>Developed scalable web applications and APIs using Django and Django REST Framework (DRF).</div>
-            <div>Collaborated with frontend teams to integrate React.js and Bootstrap for modern UI/UX.</div>
-            <div>Implemented CI/CD pipelines and Dockerized environments for efficient deployments.</div>
-            <div>Worked on AWS cloud services for hosting and automation.</div>
+            <ul>
+              <li>Developed and maintained full-stack applications and custom software for diverse client requirements.</li>
+              <li>Built scalable backend architectures, RESTful APIs, and third-party integrations.</li>
+              <li>Optimized database queries and server-side performance for growing application traffic.</li>
+              <li>Integrated payment gateways, cloud storage, notification systems, Docker, and deployment pipelines.</li>
+              <li>Diagnosed production issues, modernized legacy code, and managed secure application releases.</li>
+            </ul>
             <div class="fw-semibold mt-2">Technologies used:</div>
-            <div>Django, DRF, React.js, Bootstrap, AWS, Docker, CI/CD</div>
+            <div>Python, Django, DRF, React, PostgreSQL, AWS, GCP, Docker</div>
           </div>
         </div>
 
-        <!-- Job 2 -->
         <div class="timeline-item">
           <div class="timeline-left">
             <div class="fw-bold"><a href="https://www.xbytesolutions.com/" target="_blank">X-Byte Enterprise
@@ -225,15 +321,94 @@
             <div class="timeline-vertical"></div>
           </div>
           <div class="timeline-right">
-            <div>Built and maintained Python-based data pipelines and web scrapers.</div>
-            <div>Optimized backend performance and database queries (MySQL, PostgreSQL).</div>
-            <div>Documented processes and supported troubleshooting for ongoing projects.</div>
+            <ul>
+              <li>Built Python pipelines to scrape structured data from high-traffic platforms such as Facebook and Google Maps.</li>
+              <li>Used asynchronous scraping, headless browsers, and rotating proxies for protected, dynamic websites.</li>
+              <li>Created REST APIs for real-time access to datasets and optimized workflows for millions of records.</li>
+              <li>Automated data delivery through AWS S3, FTP, and Dropbox in CSV, JSON, XLSX, and XML formats.</li>
+              <li>Cleaned and structured raw data for downstream reporting and analysis.</li>
+            </ul>
             <div class="fw-semibold mt-2">Technologies used:</div>
-            <div>Python, MySQL, PostgreSQL, Web Scraping</div>
+            <div>Python, REST APIs, PostgreSQL, Web Scraping, AWS S3</div>
           </div>
         </div>
       </div>
     </div>
+  </div>
+
+  <div class="container section">
+    <h2 class="fw-bold text-center mb-4">Selected Projects</h2>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="card project-card">
+          <div class="card-body">
+            <h4 class="card-title fw-bold">
+              <a href="https://kwixi.ai/" target="_blank" rel="noopener noreferrer">Kwixi AI</a>
+            </h4>
+            <p class="card-text">AI-powered chatbot and analytics platform that helps digital agencies deploy branded virtual assistants.</p>
+            <ul>
+              <li>Built chatbot and client workflows with Quart and React dashboards.</li>
+              <li>Integrated LLM conversation analysis and AI-assisted report templates.</li>
+              <li>Containerized services and deployed them on Google Cloud Platform.</li>
+            </ul>
+            <div class="technology-list">Python, Quart, React, Docker, GCP, LLMs</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card project-card">
+          <div class="card-body">
+            <h4 class="card-title fw-bold">
+              <a href="http://spectum.hgaweb.com/" target="_blank" rel="noopener noreferrer">HGA Spectrum Management</a>
+            </h4>
+            <p class="card-text">Enterprise project and operations management platform for project, budget, procurement, and workforce planning.</p>
+            <ul>
+              <li>Developed Django modules, approval workflows, and expense tracking.</li>
+              <li>Implemented document management and vendor inquiry features.</li>
+              <li>Integrated GIS and utility data for infrastructure planning.</li>
+            </ul>
+            <div class="technology-list">Python, Django, PostgreSQL, GIS</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card project-card">
+          <div class="card-body">
+            <h4 class="card-title fw-bold">Automated Data Scraping &amp; Price Comparison</h4>
+            <p class="card-text">Large-scale extraction and price comparison platform serving scheduled and on-demand marketplace data.</p>
+            <ul>
+              <li>Built scheduled and live scraping APIs for Amazon, Flipkart, and other platforms.</li>
+              <li>Normalized listings and compared products and prices across marketplaces.</li>
+              <li>Automated delivery through AWS S3, FTP, and Dropbox.</li>
+            </ul>
+            <div class="technology-list">Python, REST APIs, AWS, Async Scraping, Browser Automation</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card project-card">
+          <div class="card-body">
+            <h4 class="card-title fw-bold">
+              <a href="https://clients.speakhyve.io/" target="_blank" rel="noopener noreferrer">Speakhyve</a>
+            </h4>
+            <p class="card-text">Business management platform for professional speakers to manage leads, customers, engagements, and campaigns.</p>
+            <ul>
+              <li>Built lead, customer, email campaign, and meeting workflows with Quart and React.</li>
+              <li>Added follow-up and sales pipeline capabilities.</li>
+              <li>Contributed to Docker-based deployment on Google Cloud Platform.</li>
+            </ul>
+            <div class="technology-list">Python, Quart, React, Docker, GCP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container section text-center">
+    <h2 class="fw-bold mb-3">Education &amp; Languages</h2>
+    <p class="mb-1"><strong>B.Tech / B.E. in Information Technology</strong></p>
+    <p class="text-muted">Gujarat Technological University, Ahmedabad | 2022</p>
+    <p class="mb-0">Hindi &nbsp;|&nbsp; English &nbsp;|&nbsp; Gujarati</p>
   </div>
 
   <!-- Floating Social Icons Panel -->
@@ -241,7 +416,7 @@
     <a href="https://github.com/sagarkhatridk" target="_blank"><i class="fab fa-github"></i></a>
     <a href="https://twitter.com/igsagar_" target="_blank"><i class="fab fa-twitter"></i></a>
     <a href="mailto:sagarkhatridk@gmail.com"><i class="fas fa-envelope"></i></a>
-    <a href="https://linkedin.com/in/sagar-khatri-ba1173132" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://www.linkedin.com/in/sagarkhatridk/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
   </div>
 
   <footer class="mt-5">
