@@ -55,19 +55,50 @@
 
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
       gap: 12px;
       max-width: 900px;
       margin: 0 auto;
     }
 
     .skill-chip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 64px;
       border: 1px solid var(--line);
       border-radius: 999px;
       background: var(--surface);
       padding: 10px 14px;
       text-align: center;
-      font-size: 0.92rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .skill-logo {
+      width: 36px;
+      height: 36px;
+      object-fit: contain;
+    }
+
+    .skill-icon {
+      font-size: 1.8rem;
+    }
+
+    .skill-icon-aws {
+      color: #ff9900;
+    }
+
+    .skill-icon-mcp {
+      color: #7653c1;
+    }
+
+    .skill-icon-scraping {
+      color: #52616b;
+    }
+
+    .skill-chip:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
     }
 
     .project-card {
@@ -260,7 +291,8 @@
 
   <div class="about-text">
     Software Engineer with over 4 years of experience developing web applications, backend systems, and AI-based
-    solutions. I build REST APIs, integrate LLMs into applications, and develop AI-powered chatbots and automation tools.
+    solutions. I build REST APIs, integrate LLMs into applications, and develop AI-powered chatbots and automation
+    tools.
     My experience includes Python, Django, FastAPI, React, LangChain, LangGraph, MCP, database design, third-party
     integrations, web scraping, AWS, and Google Cloud.
   </div>
@@ -268,18 +300,30 @@
   <div class="container section">
     <h2 class="fw-bold text-center mb-4">Core Skills</h2>
     <div class="skills-grid">
-      <div class="skill-chip">Python</div>
-      <div class="skill-chip">Django &amp; DRF</div>
-      <div class="skill-chip">FastAPI</div>
-      <div class="skill-chip">React</div>
-      <div class="skill-chip">PostgreSQL</div>
-      <div class="skill-chip">LangChain</div>
-      <div class="skill-chip">LangGraph</div>
-      <div class="skill-chip">MCP</div>
-      <div class="skill-chip">AWS</div>
-      <div class="skill-chip">Google Cloud</div>
-      <div class="skill-chip">Docker</div>
-      <div class="skill-chip">Web Scraping</div>
+      <div class="skill-chip" title="Python" role="img" aria-label="Python"><img class="skill-logo"
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" /></div>
+      <div class="skill-chip" title="Django &amp; DRF" role="img" aria-label="Django and Django REST Framework"><img
+          class="skill-logo" src="https://cdn.simpleicons.org/django/092E20" alt="" /></div>
+      <div class="skill-chip" title="FastAPI" role="img" aria-label="FastAPI"><img class="skill-logo"
+          src="https://cdn.simpleicons.org/fastapi/009688" alt="" /></div>
+      <div class="skill-chip" title="React" role="img" aria-label="React"><img class="skill-logo"
+          src="https://cdn.simpleicons.org/react/61DAFB" alt="" /></div>
+      <div class="skill-chip" title="PostgreSQL" role="img" aria-label="PostgreSQL"><img class="skill-logo"
+          src="https://cdn.simpleicons.org/postgresql/4169E1" alt="" /></div>
+      <div class="skill-chip" title="LangChain" role="img" aria-label="LangChain"><img class="skill-logo"
+          src="https://cdn.simpleicons.org/langchain" alt="" /></div>
+      <div class="skill-chip" title="LangGraph" role="img" aria-label="LangGraph"><img class="skill-logo"
+          src="https://cdn.simpleicons.org/langgraph/1C3C3C" alt="" /></div>
+      <div class="skill-chip" title="MCP" role="img" aria-label="MCP"><i class="skill-icon skill-icon-mcp fas fa-plug"
+          aria-hidden="true"></i></div>
+      <div class="skill-chip" title="AWS" role="img" aria-label="AWS"><i class="skill-icon skill-icon-aws fab fa-aws"
+          aria-hidden="true"></i></div>
+      <div class="skill-chip" title="Google Cloud" role="img" aria-label="Google Cloud"><img class="skill-logo"
+          src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="" /></div>
+      <div class="skill-chip" title="Docker" role="img" aria-label="Docker"><img class="skill-logo"
+          src="https://cdn.simpleicons.org/docker/2496ED" alt="" /></div>
+      <div class="skill-chip" title="Web Scraping" role="img" aria-label="Web Scraping"><i
+          class="skill-icon skill-icon-scraping fas fa-spider" aria-hidden="true"></i></div>
     </div>
   </div>
 
@@ -298,10 +342,12 @@
           </div>
           <div class="timeline-right">
             <ul>
-              <li>Developed and maintained full-stack applications and custom software for diverse client requirements.</li>
+              <li>Developed and maintained full-stack applications and custom software for diverse client requirements.
+              </li>
               <li>Built scalable backend architectures, RESTful APIs, and third-party integrations.</li>
               <li>Optimized database queries and server-side performance for growing application traffic.</li>
-              <li>Integrated payment gateways, cloud storage, notification systems, Docker, and deployment pipelines.</li>
+              <li>Integrated payment gateways, cloud storage, notification systems, Docker, and deployment pipelines.
+              </li>
               <li>Diagnosed production issues, modernized legacy code, and managed secure application releases.</li>
             </ul>
             <div class="fw-semibold mt-2">Technologies used:</div>
@@ -322,9 +368,12 @@
           </div>
           <div class="timeline-right">
             <ul>
-              <li>Built Python pipelines to scrape structured data from high-traffic platforms such as Facebook and Google Maps.</li>
-              <li>Used asynchronous scraping, headless browsers, and rotating proxies for protected, dynamic websites.</li>
-              <li>Created REST APIs for real-time access to datasets and optimized workflows for millions of records.</li>
+              <li>Built Python pipelines to scrape structured data from high-traffic platforms such as Facebook and
+                Google Maps.</li>
+              <li>Used asynchronous scraping, headless browsers, and rotating proxies for protected, dynamic websites.
+              </li>
+              <li>Created REST APIs for real-time access to datasets and optimized workflows for millions of records.
+              </li>
               <li>Automated data delivery through AWS S3, FTP, and Dropbox in CSV, JSON, XLSX, and XML formats.</li>
               <li>Cleaned and structured raw data for downstream reporting and analysis.</li>
             </ul>
@@ -345,7 +394,8 @@
             <h4 class="card-title fw-bold">
               <a href="https://kwixi.ai/" target="_blank" rel="noopener noreferrer">Kwixi AI</a>
             </h4>
-            <p class="card-text">AI-powered chatbot and analytics platform that helps digital agencies deploy branded virtual assistants.</p>
+            <p class="card-text">AI-powered chatbot and analytics platform that helps digital agencies deploy branded
+              virtual assistants.</p>
             <ul>
               <li>Built chatbot and client workflows with Quart and React dashboards.</li>
               <li>Integrated LLM conversation analysis and AI-assisted report templates.</li>
@@ -359,9 +409,11 @@
         <div class="card project-card">
           <div class="card-body">
             <h4 class="card-title fw-bold">
-              <a href="http://spectum.hgaweb.com/" target="_blank" rel="noopener noreferrer">HGA Spectrum Management</a>
+              <a href="http://spectrum.hgaweb.com/" target="_blank" rel="noopener noreferrer">HGA Spectrum
+                Management</a>
             </h4>
-            <p class="card-text">Enterprise project and operations management platform for project, budget, procurement, and workforce planning.</p>
+            <p class="card-text">Enterprise project and operations management platform for project, budget, procurement,
+              and workforce planning.</p>
             <ul>
               <li>Developed Django modules, approval workflows, and expense tracking.</li>
               <li>Implemented document management and vendor inquiry features.</li>
@@ -375,7 +427,8 @@
         <div class="card project-card">
           <div class="card-body">
             <h4 class="card-title fw-bold">Automated Data Scraping &amp; Price Comparison</h4>
-            <p class="card-text">Large-scale extraction and price comparison platform serving scheduled and on-demand marketplace data.</p>
+            <p class="card-text">Large-scale extraction and price comparison platform serving scheduled and on-demand
+              marketplace data.</p>
             <ul>
               <li>Built scheduled and live scraping APIs for Amazon, Flipkart, and other platforms.</li>
               <li>Normalized listings and compared products and prices across marketplaces.</li>
@@ -391,7 +444,8 @@
             <h4 class="card-title fw-bold">
               <a href="https://clients.speakhyve.io/" target="_blank" rel="noopener noreferrer">Speakhyve</a>
             </h4>
-            <p class="card-text">Business management platform for professional speakers to manage leads, customers, engagements, and campaigns.</p>
+            <p class="card-text">Business management platform for professional speakers to manage leads, customers,
+              engagements, and campaigns.</p>
             <ul>
               <li>Built lead, customer, email campaign, and meeting workflows with Quart and React.</li>
               <li>Added follow-up and sales pipeline capabilities.</li>
